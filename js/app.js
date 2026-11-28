@@ -1616,7 +1616,7 @@
     invalidatePlans();
     refresh();
     const missing = list.filter((f) => fileState(f).missing);
-    if (missing.length) toast(`有 ${missing.length} 個音檔找不到，清單上標「缺檔」的歌請確認有上傳到 music 資料夾。`);
+    if (missing.length) toast(`有 ${missing.length} 個音檔找不到（清單上標「缺檔」）。剛上傳的話，GitHub 更新網站要 1～2 分鐘，之後再重新整理。`);
   }
 
   // ---------- 啟動 ----------
